@@ -838,6 +838,10 @@
     margin-bottom: calc(var(--spacing) * 16);
   }
 
+  .mb-20 {
+    margin-bottom: calc(var(--spacing) * 20);
+  }
+
   .-ml-4 {
     margin-left: calc(var(--spacing) * -4);
   }
@@ -2192,6 +2196,30 @@
 
   .py-16 {
     padding-block: calc(var(--spacing) * 16);
+  }
+
+  .py-20 {
+    padding-block: calc(var(--spacing) * 20);
+  }
+
+  .py-30 {
+    padding-block: calc(var(--spacing) * 30);
+  }
+
+  .py-40 {
+    padding-block: calc(var(--spacing) * 40);
+  }
+
+  .py-46 {
+    padding-block: calc(var(--spacing) * 46);
+  }
+
+  .py-50 {
+    padding-block: calc(var(--spacing) * 50);
+  }
+
+  .py-52 {
+    padding-block: calc(var(--spacing) * 52);
   }
 
   .pt-0 {

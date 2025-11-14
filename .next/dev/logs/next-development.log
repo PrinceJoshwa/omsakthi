@@ -48,3 +48,110 @@
 [00:05:43.655] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3003/activities/centres color: rgb(120, 120, 120) color: inherit {"dp":"/activities/centres","o":"http://localhost:3003/activities/centres","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763110156729}
 [00:05:50.770] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3003/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3003/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763110163841}
 [00:07:29.655] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3003/amma/about color: rgb(120, 120, 120) color: inherit {"dp":"/amma/about","o":"http://localhost:3003/amma/about","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763110262729}
+[00:13:12.315] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3003/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3003/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763110604937}
+[00:15:27.730] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:27.991] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+      <RedirectBoundary>
+        <RedirectErrorBoundary router={{...}}>
+          <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+            <SegmentViewNode type="page" pagePath="page.tsx">
+              <SegmentTrieNode>
+              <ClientPageRoot Component={function HomePage} serverProvidedParams={{...}}>
+                <HomePage params={Promise} searchParams={Promise}>
+                  <div className="min-h-scre...">
+                    <Header>
+                    <Hero>
+                    <About>
+                      <section className="py-16 px-6...">
+                        <div className="max-w-7xl ...">
+                          <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                            <div
++                             className="text-center mb-12"
+-                             className="text-center mb-16"
+                              style={{opacity:0,transform:"translateY..."}}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          ...
+                    ...
+            ...
+          ...
+
+[00:15:27.991] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:15:27.992] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:15:27.992] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3003/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3003/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763110741069}
+[00:19:32.675] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:19:32.895] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+      <RedirectBoundary>
+        <RedirectErrorBoundary router={{...}}>
+          <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+            <SegmentViewNode type="page" pagePath="page.tsx">
+              <SegmentTrieNode>
+              <ClientPageRoot Component={function HomePage} serverProvidedParams={{...}}>
+                <HomePage params={Promise} searchParams={Promise}>
+                  <div className="min-h-scre...">
+                    <Header>
+                    <Hero>
+                    <About>
+                      <section className="py-16 px-6...">
+                        <div className="max-w-7xl ...">
+                          <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} ...>
+                            <div
++                             className="text-center mb-20"
+-                             className="text-center mb-16"
+                              style={{opacity:0,transform:"translateY..."}}
+                              ref={function useMotionRef.useCallback}
+                            >
+                          ...
+                    ...
+            ...
+          ...
+
+[00:19:32.895] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:19:32.895] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:19:32.895] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3003/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3003/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763110985971}
+[00:20:14.413] Server  LOG      ✓ Compiled in 907ms
+[00:20:26.461] Server  LOG      ✓ Compiled in 124ms
+[00:21:12.149] Server  LOG      ✓ Compiled in 494ms
+[00:21:21.006] Server  LOG      ✓ Compiled in 88ms
+[00:21:25.386] Server  LOG      ✓ Compiled in 74ms
+[00:21:31.441] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3003/amma/about color: rgb(120, 120, 120) color: inherit {"dp":"/amma/about","o":"http://localhost:3003/amma/about","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763111104508}
+[00:21:34.015] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3003/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3003/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763111107072}
+[00:22:04.840] Server  LOG      ✓ Compiled in 86ms
+[00:22:24.746] Server  LOG      ✓ Compiled in 72ms
+[00:22:30.295] Server  LOG      ✓ Compiled in 89ms
+[00:22:57.636] Server  LOG      ✓ Compiled in 209ms
+[00:23:00.846] Server  LOG      ✓ Compiled in 60ms
+[00:23:02.493] Server  LOG      ✓ Compiled in 173ms
+[00:23:06.990] Server  LOG      ✓ Compiled in 68ms
+[00:23:08.570] Server  LOG      ✓ Compiled in 186ms
+[00:23:12.452] Server  LOG      ✓ Compiled in 82ms
+[00:23:14.148] Server  LOG      ✓ Compiled in 194ms
+[00:23:17.431] Server  LOG      ✓ Compiled in 76ms
+[00:23:20.357] Server  LOG      ✓ Compiled in 140ms
+[00:23:30.455] Server  LOG      ✓ Compiled in 156ms
